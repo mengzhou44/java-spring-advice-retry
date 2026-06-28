@@ -15,7 +15,6 @@
     <artifactId>java-spring-advice-retry</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>java-spring-advice-retry</name>
-
     <properties>
         <java.version>21</java.version>
     </properties>
