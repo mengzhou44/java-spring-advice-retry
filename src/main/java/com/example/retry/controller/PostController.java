@@ -1,7 +1,6 @@
 package com.example.retry.controller;
 
 import com.example.retry.annotation.Audit;
-import com.example.retry.annotation.LimitPosts;
 import com.example.retry.model.Post;
 import com.example.retry.service.PostService;
 import lombok.RequiredArgsConstructor;
@@ -19,7 +18,6 @@ public class PostController {
     private final PostService postService;
 
     @Audit
-    @LimitPosts(size=5)
     @GetMapping
     public List<Post> getAll() {
         return postService.getAll();
